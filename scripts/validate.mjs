@@ -105,7 +105,7 @@ for (const file of markdown) {
     }
     let resolved;
     if (target.startsWith("/assets/")) {
-      resolved = path.join(root, target.slice(1));
+      resolved = path.join(root, "docs", target.slice(1));
     } else if (target.startsWith("/")) {
       // Site path such as /docs/getting-started or /pricing.
       continue;
